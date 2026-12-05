@@ -28,3 +28,6 @@ with open("demo.txt","a")as f:
 # with will close the file automatically 
 
 
+
+
+
